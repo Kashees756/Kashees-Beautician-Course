@@ -1,1 +1,0 @@
-# Kashees-Beautician-Course
